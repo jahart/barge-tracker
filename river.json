@@ -1,8 +1,8 @@
 {
   "stageFt": 22.83,
-  "trend": "rising",
+  "trend": "steady",
   "floodCategory": "no_flooding",
-  "airTempF": 44,
-  "waterTempF": null,
-  "updated": "2026-12-21T01:38:58.031Z"
+  "airTempF": 45,
+  "waterTempF": 42,
+  "updated": "2026-12-21T07:58:26.106Z"
 }
